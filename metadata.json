@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 (Whac-A-Mole)",
+  "description": "단일 index.html로 즐기는 30초 3×3 두더지 잡기 게임과 TOP 3 로컬 랭킹",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
